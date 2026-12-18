@@ -27,7 +27,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -52,7 +52,7 @@
 }
 </script>
 <style>
-:root{color-scheme:dark;--black:#111;--white:#fff;--stone:#E8E2D6;--silver:#C0C4CC;--accent:#D3D6DB;--line:#34363a;--panel:#17181a;--chrome:linear-gradient(180deg,#FBFCFD 0%,#B9BEC5 48%,#8E939B 62%,#E4E6E9 100%);--serif:Fraunces,Georgia,"Times New Roman",serif}
+:root{color-scheme:light;--black:#fff;--white:#111;--stone:#E8E2D6;--silver:#4a4a4a;--accent:#111;--line:#e3e3e3;--panel:#f5f5f4;--chrome:linear-gradient(180deg,#FBFCFD 0%,#B9BEC5 48%,#8E939B 62%,#E4E6E9 100%);--serif:Fraunces,Georgia,"Times New Roman",serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--black);color:var(--silver);font:400 17px/1.6 Figtree,"DM Sans",system-ui,sans-serif;overflow-x:clip}
@@ -66,7 +66,7 @@ a{color:inherit}
 .wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
 section{padding:clamp(60px,7.4vw,108px) 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:4px;background:var(--accent);color:var(--black);font:600 17px/1.2 Figtree,"DM Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{background:#fff}
+.btn:hover{background:#3a3a3a}
 .tag{display:inline-block;vertical-align:middle;color:var(--accent);padding:1px 8px;border:1px solid currentColor;border-radius:4px;font:500 13px/1.5 Figtree,"DM Sans",system-ui,sans-serif;letter-spacing:0;white-space:nowrap}
 h2 .tag{color:var(--accent);margin-left:6px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:30;background:#fff;color:#111;padding:12px 16px}
@@ -76,7 +76,7 @@ header{position:sticky;top:0;z-index:10;background:var(--black);border-bottom:1p
 header .wrap{display:flex;align-items:center;gap:8px;height:68px}
 .logo{display:flex;align-items:center;gap:12px;min-height:48px;margin-right:auto;color:var(--white);text-decoration:none;white-space:nowrap}
 .logo svg{width:46px;height:46px;flex:none}
-.logo b{display:block;font:600 22px/1 Cinzel,"Trajan Pro",Georgia,serif;letter-spacing:.06em;text-transform:uppercase;background:var(--chrome);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#E4E6E9}
+.logo b{display:block;font:600 22px/1 Cinzel,"Trajan Pro",Georgia,serif;letter-spacing:.06em;text-transform:uppercase;color:#111}
 .logo small{display:block;margin-top:5px;font:600 13px/1 Figtree,"DM Sans",system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--silver)}
 header nav{display:flex}
 header nav a{display:flex;align-items:center;min-height:48px;padding:0 12px;text-decoration:none;font-size:16px}
@@ -90,7 +90,7 @@ header nav a:hover{color:var(--white)}
 @keyframes in{from{opacity:0}}
 .hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:24px 64px;align-items:end;padding-top:40px;padding-bottom:48px}
 h1{font-size:clamp(40px,5.6vw,72px);line-height:1.02}
-h1 em{font-style:normal;color:#D9DCE0;background:var(--chrome);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1 em{font-style:normal}
 .hero p{margin-bottom:24px}
 
 .facts{border-block:1px solid var(--line)}
@@ -151,21 +151,22 @@ details p{padding:0 40px 26px 0}
 .phones a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
 form{display:grid;gap:22px}
 label,legend{display:block;padding:0;margin-bottom:8px;color:var(--white);font-weight:500}
-input[type=text],textarea{width:100%;min-height:52px;padding:13px 14px;border:1px solid #5d6168;border-radius:4px;background:#1b1c1e;color:var(--white);font:inherit}
+input[type=text],textarea{width:100%;min-height:52px;padding:13px 14px;border:1px solid #c4c4c4;border-radius:4px;background:#fff;color:var(--white);font:inherit}
 textarea{min-height:108px;resize:vertical;display:block}
 fieldset{margin:0;padding:0;border:0}
 .opts{display:grid;gap:8px}
-.opts label{display:flex;align-items:center;gap:12px;min-height:52px;margin:0;padding:0 14px;border:1px solid #5d6168;border-radius:4px;cursor:pointer}
-.opts label:has(:checked){border-color:var(--accent);background:#1b1c1e}
-.opts input{width:20px;height:20px;margin:0;accent-color:#D3D6DB}
+.opts label{display:flex;align-items:center;gap:12px;min-height:52px;margin:0;padding:0 14px;border:1px solid #c4c4c4;border-radius:4px;cursor:pointer}
+.opts label:has(:checked){border-color:#111;background:#f5f5f4}
+.opts input{width:20px;height:20px;margin:0;accent-color:#111}
 .note{font-size:15px}
-#ready{padding:20px;border:1px solid #5d6168;border-radius:4px}
+#ready{padding:20px;border:1px solid #c4c4c4;border-radius:4px}
 #ready b{color:var(--white);font-weight:600}
-#msg{margin:14px 0;padding:14px;background:#1b1c1e;border-radius:4px;color:var(--white);white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+#msg{margin:14px 0;padding:14px;background:#f5f5f4;border-radius:4px;color:var(--white);white-space:pre-wrap;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
 .to{white-space:nowrap}
 #copy{min-height:48px;padding:0 18px;border:1px solid var(--accent);border-radius:4px;background:none;color:var(--white);font:600 16px/1 Figtree,"DM Sans",system-ui,sans-serif;cursor:pointer}
 
-footer{border-top:1px solid var(--line);padding:48px 0}
+footer{background:#111;color:#bdbdbd;padding:48px 0}
+footer a:hover{color:#fff}footer .tag{color:#e0e0e0}
 footer .wrap{display:grid;grid-template-columns:1fr auto;gap:20px 48px;align-items:start}
 footer a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}
 footer a:hover{color:var(--white)}
@@ -179,22 +180,22 @@ footer small{font-size:15px;display:block;margin-top:14px}
 .plans ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:44px 0 0;padding:0;list-style:none}
 .plans li{display:grid;gap:14px}
 .plans svg{display:block;width:100%;height:auto;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:4px}
-.plans rect{fill:none;stroke:#6e737b;stroke-width:2}.plans rect.o{stroke:var(--accent);stroke-width:5}
+.plans rect{fill:none;stroke:#a3a3a3;stroke-width:2}.plans rect.o{stroke:var(--accent);stroke-width:5}
 .plans text{fill:var(--silver);font:500 13px Figtree,"DM Sans",system-ui,sans-serif;text-anchor:middle}
 .plans h3{font-size:clamp(24px,2.4vw,30px)}
 .journal{background:var(--panel);border-block:1px solid var(--line)}
 .journal .wrap{display:grid;grid-template-columns:4fr 8fr;gap:32px 56px}
 .stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:6px 0 34px;padding:0;list-style:none}
-.stages li{padding-top:12px;border-top:4px solid #2c2e31;font-size:15px}
+.stages li{padding-top:12px;border-top:4px solid #dedede;font-size:15px}
 .stages .done{border-color:var(--accent);color:var(--white)}
 .stages .now{border-color:var(--accent);border-top-style:dashed;color:var(--accent);font-weight:600}
 .update{display:grid;grid-template-columns:160px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
-.shot{display:grid;place-items:center;aspect-ratio:4/3;border:1px dashed #5d6168;border-radius:4px;color:#8c8a85;font-size:13px;text-align:center;padding:8px}
+.shot{display:grid;place-items:center;aspect-ratio:4/3;border:1px dashed #c4c4c4;border-radius:4px;color:#6b6b6b;font-size:13px;text-align:center;padding:8px}
 .update time{color:var(--accent);font-size:15px;font-weight:600}
 .update h3{margin:4px 0 6px;font-size:22px}
 .area .wrap{display:grid;grid-template-columns:4fr 8fr;gap:32px 56px}
 .area ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;margin:0 0 20px;padding:0;list-style:none}
-.area li{padding:14px 0;border-top:1px solid var(--line);color:#8c8a85}
+.area li{padding:14px 0;border-top:1px solid var(--line);color:#6b6b6b}
 
 @media(max-width:860px){
   html{scroll-padding-top:76px}
@@ -360,7 +361,7 @@ footer small{font-size:15px;display:block;margin-top:14px}
         <div><h3>Build</h3><p>We build it and keep you up to date while the work goes on.</p></div>
       </li>
       <li>
-        <svg viewBox="30 14 290 166" aria-hidden="true"><path d="M0 170H340"/><path d="M210 118h52v52h-52z" fill="#6e737b" stroke="none"/><path d="M190 83h62l20 35H200z" fill="#26282b"/><path d="M70 170V98L140 44l70 54v72z" fill="#C0C4CC" stroke="none"/><path d="M52 112L140 44l88 68" stroke="#111" stroke-width="13"/><path d="M50 107L140 37l90 70" stroke-width="1.6"/><path d="M122 170v-46h36v46z" fill="#111" stroke="none"/><path d="M128 170v-40h24v40z" fill="#8A6E48" stroke="none"/><path d="M86 122h22v24H86zM172 122h22v24h-22z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M226 132h22v18h-22z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M97 122v24M183 122v24M237 132v18" stroke="#111" stroke-width="2"/></svg>
+        <svg viewBox="30 14 290 166" aria-hidden="true"><path d="M0 170H340"/><path d="M210 118h52v52h-52z" fill="#a3a3a3" stroke="none"/><path d="M190 83h62l20 35H200z" fill="#26282b"/><path d="M70 170V98L140 44l70 54v72z" fill="#e9e9e9" stroke="none"/><path d="M52 112L140 44l88 68" stroke="#111" stroke-width="13"/><path d="M50 107L140 37l90 70" stroke-width="1.6"/><path d="M122 170v-46h36v46z" fill="#111" stroke="none"/><path d="M128 170v-40h24v40z" fill="#8A6E48" stroke="none"/><path d="M86 122h22v24H86zM172 122h22v24h-22z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M226 132h22v18h-22z" fill="#fff" stroke="#111" stroke-width="3"/><path d="M97 122v24M183 122v24M237 132v18" stroke="#111" stroke-width="2"/></svg>
         <div><h3>Keys</h3><p>Walk through the finished house with us, then move in.</p></div>
       </li>
     </ol>
