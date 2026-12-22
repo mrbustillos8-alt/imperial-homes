@@ -242,6 +242,14 @@ footer small{font-size:15px;display:block;margin-top:14px}
   .area ul{grid-template-columns:1fr 1fr}
 }
 
+.tour{border-top:1px solid var(--line)}
+.tour .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 56px;align-items:center}
+.tour .lede{margin:16px 0 26px}
+.tour .pic{display:block;aspect-ratio:16/10;overflow:hidden;border-radius:4px}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid var(--accent);border-radius:4px;color:var(--white);font-weight:600;text-decoration:none}
+.btn2:hover{background:var(--accent);color:var(--black)}
+@media(max-width:860px){.tour .wrap{grid-template-columns:1fr}.tour .pic{order:-1}.btn2{width:100%}}
+
 @media(max-width:860px) and (max-height:700px){
   .hero figure{height:34vh;min-height:210px}
   .hero .wrap{padding-top:22px;gap:12px}
@@ -326,6 +334,17 @@ footer small{font-size:15px;display:block;margin-top:14px}
       </article>
     </div>
     <p class="after">Want to walk through one? <a href="tel:+12084071170">Call 208-407-1170</a></p>
+  </div>
+</section>
+
+<section class="tour" id="tour">
+  <div class="wrap">
+    <div>
+      <h2>Walk around it in 3D <span class="tag">Sample</span></h2>
+      <p class="lede">Spin the house, zoom in close, and see it in daylight or with the lights on at night.</p>
+      <a class="btn2" href="3d/">Open the 3D view</a>
+    </div>
+    <a class="pic" href="3d/" aria-label="Open the 3D view"><img src="photos/3d-preview.jpg" width="1600" height="1000" loading="lazy" alt="Sample 3D model of a home at dusk"></a>
   </div>
 </section>
 
